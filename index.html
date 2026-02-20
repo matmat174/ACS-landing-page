@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACS x Reworld Media | Partenariat Stratégique</title>
+    
+    <!-- Framework Tailwind pour un rendu pro immédiat -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Polices Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; }
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #2dd4bf 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(59, 130, 246, 0.5);
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #2563eb 0%, #0891b2 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+            filter: brightness(1.1);
+            transform: scale(1.05);
+        }
+        section { scroll-margin-top: 100px; }
+    </style>
+</head>
+<body class="text-slate-200 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/90 backdrop-blur-xl border-b border-white/5 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center p-2 shadow-xl shadow-blue-500/10">
+                <img src="https://albertschool.com/wp-content/uploads/2022/06/Logo-Albert-School.png" alt="[Logo Albert School]" class="w-full h-auto">
+            </div>
+            <span class="font-extrabold text-xl tracking-tighter uppercase text-white">ACS <span class="text-blue-500">Sailing</span></span>
+        </div>
+        <div class="hidden md:flex gap-10 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+            <a href="#accueil" class="hover:text-white transition">Accueil</a>
+            <a href="#vision" class="hover:text-white transition">ROI Média</a>
+            <a href="#valeurs" class="hover:text-white transition">Valeurs</a>
+            <a href="#offres" class="hover:text-white transition">Partenariat</a>
+        </div>
+        <a href="#offres" class="btn-gradient text-white px-8 py-2.5 rounded-full font-bold text-xs uppercase shadow-lg shadow-blue-500/20">
+            Devenir Sponsor
+        </a>
+    </nav>
+
+    <!-- Slide 1: Hero (Qui sommes-nous) -->
+    <header id="accueil" class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,_rgba(30,58,138,0.3)_0%,_rgba(2,6,23,1)_100%)] -z-10"></div>
+        
+        <div class="max-w-5xl">
+            <span class="inline-block px-5 py-1.5 rounded-full border border-blue-500/30 text-blue-400 text-[10px] font-bold tracking-[0.4em] uppercase mb-10 animate-pulse">Partenariat Reworld Media 2025</span>
+            <h1 class="text-5xl md:text-8xl font-extrabold text-white mb-8 tracking-tighter leading-[1.1]">
+                Albert Crew Sailing <br><span class="gradient-text">Génération Data.</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-400 max-w-3xl mx-auto font-light leading-relaxed mb-16">
+                L'alliance entre l'excellence des <span class="text-white font-semibold">Mines Paris</span> et la puissance technologique d'<span class="text-white font-semibold">Albert School</span>.
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+                <div class="glass-card p-8 rounded-3xl">
+                    <p class="text-5xl font-black text-white mb-2">1<sup>er</sup></p>
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest">Événement Étudiant</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl">
+                    <p class="text-5xl font-black text-white mb-2">30</p>
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest">Experts Data-Elite</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl">
+                    <p class="text-5xl font-black text-white mb-2">12<sup>e</sup></p>
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest">Performance sur 50</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl">
+                    <p class="text-5xl font-black text-white mb-2">45</p>
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest">Années d'Histoire</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Slide 2: ROI (Pourquoi nous) -->
+    <section id="vision" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-12">
+            <div class="max-w-2xl">
+                <h2 class="text-5xl md:text-7xl font-extrabold text-white mb-8 uppercase tracking-tighter leading-none">Votre <span class="text-blue-600">ROI Média</span></h2>
+                <div class="h-2 w-32 bg-blue-600 rounded-full"></div>
+            </div>
+            <p class="text-slate-400 text-xl md:w-1/3 font-light">Nous transformons le sponsoring passif en un véritable moteur d'acquisition d'audience qualifiée.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass-card p-12 rounded-[2.5rem]">
+                <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-blue-500/20">
+                    <i class="fa-solid fa-chart-line text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-6 text-white uppercase">Acquisition</h3>
+                <p class="text-slate-400 text-lg leading-relaxed">Conversion de 1 000 étudiants à haut potentiel en abonnés Premium pour vos titres via des activations QR terrain.</p>
+            </div>
+            <div class="glass-card p-12 rounded-[2.5rem]">
+                <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-blue-500/20">
+                    <i class="fa-solid fa-brain text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-6 text-white uppercase">Marque Employeur</h3>
+                <p class="text-slate-400 text-lg leading-relaxed">Accès exclusif au vivier Data d'Albert School. Recrutez les futurs leaders qui coderont vos modèles IA.</p>
+            </div>
+            <div class="glass-card p-12 rounded-[2.5rem]">
+                <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-blue-500/20">
+                    <i class="fa-solid fa-camera text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-6 text-white uppercase">Brand Content</h3>
+                <p class="text-slate-400 text-lg leading-relaxed">Co-création de formats vidéo immersifs "Performance & Voile" pour alimenter vos plateformes sociales et digitales.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Valeurs (1 lettre 1 sourire, écologie) -->
+    <section id="valeurs" class="py-32 bg-white/5 border-y border-white/5 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative rounded-[3rem] overflow-hidden shadow-2xl h-[550px] border border-white/10 group">
+                <!-- Image de votre équipage à intégrer ici -->
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/14130164223953988508" alt="[Photo de l'équipage ACS]" class="w-full h-full object-cover opacity-60 transition-transform duration-1000 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent p-12 flex flex-col justify-end">
+                    <h3 class="text-4xl font-bold text-white mb-4 uppercase tracking-tighter">Écologie & Inclusion</h3>
+                    <p class="text-slate-400 text-xl font-light">Le sport comme vecteur de solidarité et de protection des océans.</p>
+                </div>
+            </div>
+            <div class="space-y-12">
+                <div class="flex gap-8 group">
+                    <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center text-blue-400 flex-shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-all"><i class="fa-solid fa-envelope-open-text text-3xl"></i></div>
+                    <div>
+                        <h4 class="text-2xl font-bold text-white mb-3 uppercase tracking-tight">1 Lettre 1 Sourire</h4>
+                        <p class="text-slate-400 text-lg font-light leading-relaxed">Lutte contre l'isolement des seniors : rédaction de 300 lettres manuscrites par l'équipage durant la régate.</p>
+                    </div>
+                </div>
+                <div class="flex gap-8 group">
+                    <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center text-blue-400 flex-shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-all"><i class="fa-solid fa-leaf text-3xl"></i></div>
+                    <div>
+                        <h4 class="text-2xl font-bold text-white mb-3 uppercase tracking-tight">Fondation de la Mer</h4>
+                        <p class="text-slate-400 text-lg font-light leading-relaxed">Régate zéro plastique, collectes de déchets et sensibilisation éco-data sur tout le village étudiant.</p>
+                    </div>
+                </div>
+                <div class="flex gap-8 group">
+                    <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center text-blue-400 flex-shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-all"><i class="fa-solid fa-wheelchair text-3xl"></i></div>
+                    <div>
+                        <h4 class="text-2xl font-bold text-white mb-3 uppercase tracking-tight">Handisport & Inclusion</h4>
+                        <p class="text-slate-400 text-lg font-light leading-relaxed">Soutien aux équipages en situation de handicap pour une voile accessible à tous.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Offres (Prix mis à jour) -->
+    <section id="offres" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-24">
+            <h2 class="text-5xl md:text-7xl font-extrabold text-white mb-6 uppercase tracking-tighter">Partenariats <span class="text-blue-600">2025</span></h2>
+            <div class="h-2 w-32 bg-blue-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-stretch">
+            <div class="glass-card p-10 rounded-3xl flex flex-col items-center text-center">
+                <p class="text-slate-500 font-bold uppercase text-[10px] tracking-[0.3em] mb-6">Moussaillon</p>
+                <p class="text-4xl font-black text-white mb-10">2 500 €</p>
+                <ul class="text-slate-400 space-y-5 text-sm text-left w-full mb-12 flex-grow font-light">
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Supports digitaux</li>
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Visibilité LinkedIn</li>
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Logo Village</li>
+                </ul>
+                <button class="w-full py-3 border border-white/20 rounded-xl text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Choisir</button>
+            </div>
+            
+            <div class="glass-card p-10 rounded-3xl flex flex-col items-center text-center">
+                <p class="text-slate-500 font-bold uppercase text-[10px] tracking-[0.3em] mb-6">Matelot</p>
+                <p class="text-4xl font-black text-white mb-10">5 000 €</p>
+                <ul class="text-slate-500 space-y-5 text-sm text-left w-full mb-12 flex-grow font-light">
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Tenues Officielles</li>
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Pavillon Bateau</li>
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Goodies Équipage</li>
+                </ul>
+                <button class="w-full py-3 border border-white/20 rounded-xl text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Choisir</button>
+            </div>
+
+            <div class="glass-card p-10 rounded-3xl flex flex-col items-center text-center border-blue-500/30">
+                <p class="text-slate-500 font-bold uppercase text-[10px] tracking-[0.3em] mb-6">Capitaine</p>
+                <p class="text-4xl font-black text-white mb-10">10 000 €</p>
+                <ul class="text-slate-500 space-y-5 text-sm text-left w-full mb-12 flex-grow font-light">
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Logo sur la Coque</li>
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> Social Media Dédié</li>
+                    <li><i class="fa-solid fa-check text-blue-500 mr-3"></i> BDD Étudiants</li>
+                </ul>
+                <button class="w-full py-3 border border-blue-500/30 rounded-xl text-xs font-bold uppercase tracking-widest hover:bg-blue-600 hover:text-white transition">Choisir</button>
+            </div>
+
+            <div class="bg-blue-600 p-10 rounded-3xl flex flex-col items-center text-center text-white md:scale-110 shadow-3xl shadow-blue-500/40 relative overflow-hidden ring-4 ring-blue-400">
+                <div class="absolute top-0 right-0 bg-white text-blue-600 text-[9px] px-6 py-1.5 font-black uppercase transform rotate-45 translate-x-5 translate-y-3 shadow-lg">Premium</div>
+                <p class="text-blue-100 font-bold uppercase text-[10px] tracking-[0.3em] mb-6">Amiral</p>
+                <p class="text-4xl font-black text-white mb-10">20 000 €</p>
+                <ul class="text-blue-50 space-y-5 text-sm text-left w-full mb-12 flex-grow font-light">
+                    <li class="font-bold text-white"><i class="fa-solid fa-star mr-3 text-yellow-400"></i> Grand Voile + Coque</li>
+                    <li><i class="fa-solid fa-check mr-3"></i> Exclusivité Secteur</li>
+                    <li><i class="fa-solid fa-check mr-3"></i> 2 Amphis Recrutement</li>
+                    <li><i class="fa-solid fa-check mr-3"></i> Co-création de Contenu</li>
+                </ul>
+                <button class="w-full py-4 bg-white text-blue-700 rounded-xl font-black uppercase tracking-widest hover:bg-slate-100 transition shadow-xl">Partenaire Titre</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="py-32 px-6 border-t border-white/5 bg-slate-950/50 backdrop-blur-3xl">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-6xl font-black text-white mb-12 uppercase tracking-tighter">Lever l'ancre ?</h2>
+            <div class="grid md:grid-cols-3 gap-10 mb-24 text-left">
+                <div class="p-8 rounded-[2rem] bg-white/5 border border-white/5">
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest mb-4">Partenariats</p>
+                    <p class="text-2xl font-bold text-white">Mathéo Pradels</p>
+                    <p class="text-slate-500 text-lg mt-2 font-light">+33 7 66 09 60 66</p>
+                </div>
+                <div class="p-8 rounded-[2rem] bg-white/5 border border-white/5">
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest mb-4">Présidence</p>
+                    <p class="text-2xl font-bold text-white">Joseph Abdo</p>
+                    <p class="text-slate-500 text-lg mt-2 font-light">albertcrew@albertschool.com</p>
+                </div>
+                <div class="p-8 rounded-[2rem] bg-white/5 border border-white/5">
+                    <p class="text-blue-500 text-[10px] font-bold uppercase tracking-widest mb-4">Secrétariat</p>
+                    <p class="text-2xl font-bold text-white">Flore Jaskulké</p>
+                    <p class="text-slate-500 text-lg mt-2 font-light">@albertcrew_</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 text-slate-600 text-[10px] font-bold uppercase tracking-[0.3em]">
+                <p>Albert Crew Sailing | Mines Paris | Albert School | PSL</p>
+                <div class="flex gap-10">
+                    <a href="#" class="hover:text-white transition">LinkedIn</a>
+                    <a href="#" class="hover:text-white transition">Instagram</a>
+                    <a href="#" class="hover:text-white transition">Spi Dauphine</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
